@@ -1,0 +1,102 @@
+[
+    {
+        "id": 1,
+        "name": "Rahul Sharma",
+        "roll_no": "101",
+        "course": "Python Programming",
+        "college": "ABC College",
+        "city": "Indore",
+        "email": "rahul.sharma@example.com",
+        "year": 2
+    },
+    {
+        "id": 2,
+        "name": "Priya Verma",
+        "roll_no": "102",
+        "course": "FastAPI Development",
+        "college": "XYZ Institute",
+        "city": "Bhopal",
+        "email": "priya.verma@example.com",
+        "year": 3
+    },
+    {
+        "id": 3,
+        "name": "Amit Patel",
+        "roll_no": "103",
+        "course": "Data Science",
+        "college": "ABC College",
+        "city": "Indore",
+        "email": "amit.patel@example.com",
+        "year": 1
+    },
+    {
+        "id": 4,
+        "name": "Sneha Gupta",
+        "roll_no": "104",
+        "course": "Web Development",
+        "college": "Central Institute of Technology",
+        "city": "Ujjain",
+        "email": "sneha.gupta@example.com",
+        "year": 2
+    },
+    {
+        "id": 5,
+        "name": "Vikram Singh",
+        "roll_no": "105",
+        "course": "Machine Learning",
+        "college": "XYZ Institute",
+        "city": "Bhopal",
+        "email": "vikram.singh@example.com",
+        "year": 4
+    },
+    {
+        "id": 6,
+        "name": "Neha Jain",
+        "roll_no": "106",
+        "course": "Artificial Intelligence",
+        "college": "ABC College",
+        "city": "Dewas",
+        "email": "neha.jain@example.com",
+        "year": 3
+    },
+    {
+        "id": 7,
+        "name": "Karan Mehta",
+        "roll_no": "107",
+        "course": "Cyber Security",
+        "college": "Central Institute of Technology",
+        "city": "Indore",
+        "email": "karan.mehta@example.com",
+        "year": 1
+    },
+    {
+        "id": 8,
+        "name": "Pooja Mishra",
+        "roll_no": "108",
+        "course": "Cloud Computing",
+        "college": "XYZ Institute",
+        "city": "Bhopal",
+        "email": "pooja.mishra@example.com",
+        "year": 2
+    },
+    {
+        "id": 9,
+        "name": "Arjun Rao",
+        "roll_no": "109",
+        "course": "Full Stack Development",
+        "college": "ABC College",
+        "city": "Jabalpur",
+        "email": "arjun.rao@example.com",
+        "year": 3
+    },
+    {
+        "id": 10,
+        "name": "Isha Khan",
+        "roll_no": "110",
+        "course": "Database Management",
+        "college": "Central Institute of Technology",
+        "city": "Gwalior",
+        "email": "isha.khan@example.com",
+        "year": 1
+    }
+]
