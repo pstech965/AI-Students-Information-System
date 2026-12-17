@@ -1,6 +1,7 @@
-fastapi
-uvicorn
+ddgs
 requests
 beautifulsoup4
 google-genai
 python-dotenv
+fastapi
+uvicorn

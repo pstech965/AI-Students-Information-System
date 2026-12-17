@@ -98,5 +98,16 @@
         "city": "Gwalior",
         "email": "isha.khan@example.com",
         "year": 1
+    },
+
+     {
+        "id": 11,
+        "name": "Adarsh Sendhav",
+        "roll_no": "110",
+        "course": "Mern-stack Development",
+        "college": "Central Institute of Technology",
+        "city": " Indore",
+        "email": "isha.khan@example.com",
+        "year": 1
     }
 ]
